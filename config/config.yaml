@@ -1,0 +1,56 @@
+# config.yaml — CMO Technical Transfer Toolkit configuration
+# Modify these settings to match your organisation's standards.
+
+app:
+  name: "CMO Technical Transfer Documentation & Gap Analysis Toolkit"
+  version: "1.2.0"
+  author: "Shubham Nehate"
+  contact: "shubhamnehate@gmail.com"
+
+# Risk thresholds (RPN = Severity x Occurrence x Detectability)
+risk:
+  thresholds:
+    high: 200
+    medium: 100
+    low: 50
+
+  # Scoring scale maximum (1–10 per ICH Q9)
+  scale_max: 10
+
+# Output paths (relative to project root)
+paths:
+  output_dir: "output"
+  reports_subdir: "reports"
+  documents_subdir: "documents"
+  data_dir: "data/sample_data"
+
+# Excel / PDF report settings
+reports:
+  company_name: "Pharmaceutical Sciences — Technical Operations"
+  document_controlled: true
+  classification: "CONFIDENTIAL"
+  footer_text: >
+    This document is prepared in accordance with ICH Q8, Q9, and Q10 principles.
+    It is intended for internal use only and should not be distributed outside
+    the authorised technical transfer team without prior written approval.
+
+# Regulatory reference standards used in the toolkit
+regulatory:
+  risk_framework: "ICH Q9(R1) Quality Risk Management (2023)"
+  process_validation: "ICH Q8(R2) Pharmaceutical Development"
+  quality_system: "ICH Q10 Pharmaceutical Quality System"
+  gmp_apis: "ICH Q7 Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients"
+  analytical_procedures: "ICH Q2(R2) Validation of Analytical Procedures (2023)"
+
+# Category-level default severity scores for unknown gap types
+default_risk_scores:
+  process_parameter: [5, 4, 5]   # [Severity, Occurrence, Detectability]
+  equipment: [5, 4, 4]
+  raw_material: [5, 4, 4]
+  analytical_method: [3, 4, 4]
+
+# Logging
+logging:
+  default_level: "INFO"
+  format: "%(asctime)s  %(levelname)-8s  %(name)s  %(message)s"
+  date_format: "%Y-%m-%d %H:%M:%S"

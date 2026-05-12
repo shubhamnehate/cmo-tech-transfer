@@ -1,0 +1,14 @@
+Unit_Operation,Equipment,Sending_Site_Equipment,Receiving_Site_Equipment,Sending_Capacity_L,Receiving_Capacity_L,Sending_Manufacturer,Receiving_Manufacturer,Notes
+Granulation (Wet),High-Shear Granulator,GEA Collette GRAL 150,Diosna P 1/300,150,300,GEA,Diosna,Different manufacturer and bowl geometry; scale-up characterisation required
+Drying,Fluid Bed Dryer,Glatt GPCG 150,Glatt GPCG 200,150,200,Glatt,Glatt,Same manufacturer; minor capacity scale-up (1.33x); evaluate batch size and drying time
+Milling,Comil Conical Mill,Quadro Comil 197S,Quadro Comil 197S,N/A,N/A,Quadro,Quadro,Identical model; no equipment gap identified
+Blending (Final),Bin Blender,IBC Bin 400L,IBC Bin 600L,400,600,Servolift,Servolift,Same design; scale factor 1.5x; evaluate blending time and uniformity
+Compression,Rotary Tablet Press,Korsch XL 800,Korsch XL 800,N/A,N/A,Korsch,Korsch,Identical press model; confirm tooling compatibility and punch set qualification
+Compression,Tablet Press Tooling,Natoli B-Tool,Natoli B-Tool,N/A,N/A,Natoli,Natoli,Same tooling supplier and geometry
+Film Coating,Film Coating Pan,O'Hara Labcoat III (150 kg),Syntegon HiCoater 200 (200 kg),150,200,O'Hara,Syntegon,Different manufacturer; pan geometry and airflow pattern differences; evaluate spray rate and coating uniformity
+Sieving / Milling,Oscillating Granulator,Frewitt MG-333,Frewitt MG-333,N/A,N/A,Frewitt,Frewitt,Identical model; no gap
+Dispensing / Weighing,Dispensing Booth,Custom Laminar Flow,Custom Laminar Flow,N/A,N/A,In-house,In-house,Confirm ISO 5 classification at receiving site
+Packaging (Primary),Blister Machine,Uhlmann UPS 4,Uhlmann B1240,N/A,N/A,Uhlmann,Uhlmann,Different model; confirm sealing parameters and cavity dimensions
+Packaging (Secondary),Cartoner,IMA C35,Marchesini MA305,N/A,N/A,IMA,Marchesini,Different OEM; confirm line qualification and print control system
+Water System,Purified Water System,Elga PureFlex 600,Millipore Milli-Q Integral,600,800,Elga,Millipore,Equivalent compendial quality (Ph. Eur.); confirm TOC and conductivity equivalence
+HVAC,Granulation Suite HVAC,AHU-GR-01 (Class D),AHU-GR-01 (Class D),N/A,N/A,In-house,In-house,Environmental classification equivalent; confirm differential pressure and particle count data

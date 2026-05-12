@@ -1,0 +1,26 @@
+Process_Step,Parameter,Unit,Sending_Site_Range,Receiving_Site_Range,Critical,Comments
+Dispensing,Weighing Accuracy,g,±0.5,±0.5,No,Same balance class at both sites — no action required
+Dispensing,Temperature (Storage),°C,15 - 25,15 - 25,No,Aligned; standard ambient dispensing area
+Granulation (Wet),Impeller Speed,rpm,150 - 250,200 - 350,YES,Receiving site range is shifted higher; DoE recommended to confirm blend homogeneity
+Granulation (Wet),Chopper Speed,rpm,1000 - 1500,1000 - 1500,No,Equivalent range; document in process description
+Granulation (Wet),Binder Addition Rate,g/min,80 - 120,60 - 110,YES,Partial overlap — bridging study required for CPP range alignment
+Granulation (Wet),Inlet Air Temperature,°C,55 - 65,55 - 65,No,Controlled range equivalent
+Granulation (Wet),End-Point Torque,Nm,8 - 14,10 - 16,YES,No overlap at upper end; evaluate granule properties at boundary conditions
+Drying (FBD),Inlet Air Temperature,°C,55 - 70,60 - 75,YES,Partial overlap; confirm drying endpoint by LOD testing at receiving site
+Drying (FBD),LOD Target,% w/w,1.0 - 2.5,1.0 - 2.5,YES,Target range aligned — confirm with three consecutive validation batches
+Drying (FBD),Batch Size,kg,100,150,YES,Scale-up factor 1.5x; re-evaluate drying time and air volume
+Milling,Screen Size,mm,1.0,1.0,No,Same screen geometry — no gap identified
+Milling,Mill Speed,rpm,3000 - 3500,3000 - 4000,No,Minor difference at upper bound; evaluate fines fraction
+Blending (Final),Blender Speed,rpm,12 - 18,10 - 18,No,Receiving site lower bound is 2 rpm lower; evaluate blend uniformity at 10 rpm
+Blending (Final),Blend Time,min,15 - 20,15 - 20,No,Equivalent range — no gap
+Blending (Final),Lubricant Addition Time,min,5,5,No,Fixed process step; equivalent at both sites
+Compression,Compression Force (Target),kN,12 - 18,14 - 20,YES,Receiving site range shifted; confirm tablet hardness and dissolution equivalence
+Compression,Turret Speed,rpm,40 - 60,40 - 55,No,Slight upper difference; within equipment capability
+Compression,Tablet Hardness Target,N,80 - 120,80 - 120,YES,Aligned target range — confirm in PPQ batches
+Compression,Tablet Thickness Target,mm,4.8 - 5.2,4.8 - 5.2,No,Aligned
+Film Coating,Inlet Air Temperature,°C,55 - 65,55 - 65,No,Equivalent
+Film Coating,Pan Speed,rpm,8 - 12,8 - 14,No,Receiving site has slightly wider range; evaluate coating uniformity
+Film Coating,Spray Rate,g/min,120 - 180,100 - 180,No,Partial overlap; confirm droplet size and coating appearance
+Film Coating,Exhaust Temperature Target,°C,40 - 48,40 - 48,No,Aligned target range
+Film Coating,Weight Gain Target,% w/w,3.0 - 4.0,3.0 - 4.0,YES,CQA-linked parameter — aligned; verify with three PPQ batches
+Packaging,Line Speed,units/min,100 - 200,80 - 200,No,Receiving site lower minimum; evaluate sealing integrity at 80 units/min
